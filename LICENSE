@@ -1,0 +1,23 @@
+CGA MCP (cga-mcp) License
+
+Copyright (c) 2025-2026 CodeGenApps. All rights reserved.
+
+This software (the cga-mcp program, CLI and its npm / Homebrew / release
+packages) is proprietary. You are granted a free, non-exclusive,
+non-transferable license to install and use it unmodified to work with the
+CGA platform (https://cgapps.dev) and the projects you build on it.
+
+You may not, without prior written permission from CodeGenApps:
+  - copy, modify, decompile, reverse engineer or create derivative works of it,
+    except as permitted by applicable law;
+  - sell, sublicense, rent or redistribute it, alone or as part of another
+    product or service;
+  - use it to access or build a service that competes with the CGA platform.
+
+Your use of the CGA platform itself is governed by the CGA Terms of Service.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+CODEGENAPPS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
