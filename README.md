@@ -10,7 +10,7 @@ Every production change waits for your approval.
 
 [繁體中文說明](#繁體中文)
 
-![Demo: Claude Code builds a points membership API with cga-mcp](https://raw.githubusercontent.com/codegenapps/cga-mcp-releases/main/assets/demo.gif)
+![Demo: Claude Code builds a points membership API with cga-mcp](https://raw.githubusercontent.com/codegenapps/cga-mcp-releases/refs/heads/main/assets/demo.gif)
 
 <sub>A real Claude Code session on cgapps.dev (deploy waits sped up): new project → tables and permissions → deploy → admin-only workflows → API tests, including permission checks.</sub>
 
@@ -105,7 +105,7 @@ Proprietary — free to use with a CGA account. See [LICENSE](LICENSE).
 cga-mcp 讓 Claude Code、Cursor、Codex、Gemini CLI、VS Code、Claude Desktop 直接操作 [CodeGenApps（CGA）](https://codegenapps.com)。
 用一般的話描述你的 App，AI 就會設計資料庫、設定權限、部署 REST / GraphQL API，並把網站發佈上線。正式環境的每一個變更都要經過你同意。
 
-![示範：Claude Code 用 cga-mcp 做出會員集點 API](https://raw.githubusercontent.com/codegenapps/cga-mcp-releases/main/assets/demo.gif)
+![示範：Claude Code 用 cga-mcp 做出會員集點 API](https://raw.githubusercontent.com/codegenapps/cga-mcp-releases/refs/heads/main/assets/demo.gif)
 
 <sub>真實的 Claude Code 工作階段（正式站 cgapps.dev，部署等待已快轉）：建立專案 → 資料表與權限 → 部署 → 管理員專用的工作流程 → 測試 API 與權限。</sub>
 
